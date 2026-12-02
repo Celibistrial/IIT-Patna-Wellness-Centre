@@ -5,10 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Institute Wellness Centre | IIT Patna</title>
   <meta name="description" content="The Institute Wellness Centre at IIT Patna supports the mental, emotional, physical and social well-being of students.">
+  <meta name="theme-color" content="#17336b">
   <link rel="icon" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <!-- ===== Icon set (inline SVG, used with <use href="#i-...">) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></symbol>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/><path d="M22 10v6"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+      <symbol id="i-heartpulse" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></symbol>
+      <symbol id="i-peers" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3"/><path d="M6.5 20v-1a5.5 5.5 0 0 1 11 0v1"/><circle cx="4.5" cy="10" r="2"/><path d="M1.5 18v-.5A3.5 3.5 0 0 1 5 14"/><circle cx="19.5" cy="10" r="2"/><path d="M22.5 18v-.5A3.5 3.5 0 0 0 19 14"/></symbol>
+      <symbol id="i-steth" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+      <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+    </defs>
+  </svg>
 
   <a class="skip" href="#main">Skip to content</a>
 
@@ -16,13 +42,13 @@
   <header class="site-header">
     <div class="header-accent" aria-hidden="true"></div>
     <div class="wrap">
-      <div class="brand">
-        <img class="logo" src="images/logo.png" alt="Institute Wellness Centre, IIT Patna logo" width="64" height="64">
+      <a class="brand" href="#home">
+        <img class="logo" src="images/logo-256.png" alt="Institute Wellness Centre, IIT Patna logo" width="256" height="256">
         <div>
           <p class="brand-title">Institute Wellness Centre</p>
           <p class="brand-sub">Indian Institute of Technology Patna</p>
         </div>
-      </div>
+      </a>
 
       <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
 
@@ -52,15 +78,14 @@
           <p>At IIT Patna, we believe that academic excellence and personal well-being go hand in hand. The Institute Wellness Centre is dedicated to promoting the mental, emotional, physical and social well-being of students, enabling them to lead a healthy, balanced and fulfilling campus life.</p>
           <p>The Centre strives to create a safe, supportive, inclusive and compassionate environment where every student feels valued, heard and respected. Through professional counselling, preventive wellness initiatives, faculty mentorship, peer support and recreational activities, the Centre supports students in navigating the challenges of academic and personal life.</p>
           <p>Our approach extends beyond addressing mental health concerns. We emphasise early intervention, emotional resilience, healthy lifestyle practices, positive relationships and a strong sense of belonging within the campus community.</p>
-          <p class="pullquote">Your well-being matters. Reaching out for support is a sign of strength.</p>
+          <p class="pullquote"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>Your well-being matters. Reaching out for support is a sign of strength.</p>
           <p class="buttons">
             <a class="btn" href="#contact">Contact the Centre</a>
             <a class="btn btn-plain" href="#reach-out">When to reach out</a>
           </p>
         </div>
-        <!-- Replace with: <img src="images/hero.jpg" alt="..."> -->
-        <div class="photo" role="img" aria-label="Photo placeholder: campus or Wellness Centre">
-          <span>Photo<br><small>Campus / Wellness Centre</small></span>
+        <div class="hero-logo">
+          <img src="images/logo.png" alt="Institute Wellness Centre, IIT Patna emblem" width="720" height="720">
         </div>
       </div>
     </section>
@@ -72,13 +97,13 @@
         <p class="lead">The Institute Wellness Centre operates under the Office of the Dean of Student Affairs, IIT Patna, with the involvement of faculty members, wellness wardens, professional counsellors, medical professionals and student volunteers. The Centre adopts a collaborative approach to student wellness, bringing together institutional resources, professional expertise and student-led initiatives to make appropriate support accessible throughout the academic journey.</p>
 
         <div class="two-col">
-          <div>
+          <div class="card card-vision">
             <h3>Our Vision</h3>
             <p>To create a healthy, inclusive, compassionate and resilient campus community where every student is empowered to achieve academic excellence, personal growth and holistic well-being.</p>
           </div>
-          <div>
+          <div class="card card-mission">
             <h3>Our Mission</h3>
-            <ul>
+            <ul class="ticks">
               <li>Promote mental, emotional, physical and social well-being.</li>
               <li>Facilitate accessible, confidential and professional counselling services.</li>
               <li>Develop proactive mechanisms for early identification of wellness concerns and timely support.</li>
@@ -94,131 +119,133 @@
     </section>
 
     <!-- ===== TEAM ===== -->
-    <section id="team" class="tinted">
+    <section id="team" class="tinted tint-blue">
       <div class="wrap">
         <h2>Our Team</h2>
         <p class="lead">The Centre works under the Office of the Dean of Student Affairs. The team is listed below in order of its structure, from the Dean to the professional counsellors and the Medical Unit.</p>
 
-        <figure class="structure">
-          <img src="images/team-structure.png" alt="Structure of the Wellness Centre: the Office of the Dean, Student Affairs oversees the Institute Wellness Centre, which works through the Professor In-charge Wellness, the Institute Wellness Committee (policy and oversight), Wellness Wardens (faculty support) and the Student Wellness Team (peer engagement). All are supported by Professional Counsellors and the Medical Unit." width="1280" height="1080">
+        <!-- Organisation chart (pure HTML/CSS, so it stays sharp at any size) -->
+        <figure class="org" aria-label="Structure of the Wellness Centre: the Office of the Dean, Student Affairs oversees the Institute Wellness Centre, which works through the Professor In-charge Wellness, the Institute Wellness Committee (policy and oversight), Wellness Wardens (faculty support) and the Student Wellness Team (peer engagement). All are supported by Professional Counsellors and the Medical Unit.">
+          <a class="org-node org-dean" href="#team-dean">
+            <svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg>
+            <strong>Office of the Dean</strong><span>Student Affairs</span>
+          </a>
+          <div class="org-line" aria-hidden="true"></div>
+          <div class="org-node org-centre">
+            <svg class="ico" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <strong>Institute Wellness Centre</strong><span>IIT Patna</span>
+          </div>
+          <div class="org-line" aria-hidden="true"></div>
+          <ul class="org-branches">
+            <li><a class="org-card c-orange" href="#team-pic"><span class="org-icon"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span><strong>Professor In-charge Wellness</strong><span>Faculty Coordinator, Institute Wellness Centre</span></a></li>
+            <li><a class="org-card c-purple" href="#team-committee"><span class="org-icon"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span><strong>Institute Wellness Committee</strong><span>Policy &amp; oversight</span></a></li>
+            <li><a class="org-card c-yellow" href="#wardens"><span class="org-icon"><svg class="ico" aria-hidden="true"><use href="#i-heartpulse"/></svg></span><strong>Wellness Wardens</strong><span>Faculty support</span></a></li>
+            <li><a class="org-card c-green" href="#team-students"><span class="org-icon"><svg class="ico" aria-hidden="true"><use href="#i-peers"/></svg></span><strong>Student Wellness Team</strong><span>Peer engagement</span></a></li>
+          </ul>
+          <div class="org-support-line" aria-hidden="true"><span>Supports all teams</span></div>
+          <a class="org-node org-support" href="#team-counsellors">
+            <svg class="ico" aria-hidden="true"><use href="#i-steth"/></svg>
+            <strong>Professional Counsellors &amp; Medical Unit</strong><span>Coordinator, Institute Wellness Centre</span>
+          </a>
         </figure>
 
-        <div class="hier">
+        <div class="team-list">
 
           <!-- Dean -->
-          <div class="tier">
-            <div class="team-block">
-              <h3>Dean of Student Affairs</h3>
-              <ul class="people">
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Prof. Jimson Mathew</strong><span class="p-sub">Dean of Student Affairs, IIT Patna</span></div></li>
-              </ul>
-              <p>The Institute Wellness Centre operates under the Office of the Dean of Student Affairs.</p>
-            </div>
+          <div class="team-block c-blue" id="team-dean">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></span>Dean of Student Affairs</h3>
+            <ul class="people">
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Prof. Jimson Mathew</strong><span class="p-sub">Dean of Student Affairs, IIT Patna</span></div></li>
+            </ul>
+            <p>The Institute Wellness Centre operates under the Office of the Dean of Student Affairs.</p>
           </div>
 
-          <!-- Institute Wellness Centre node -->
-          <div class="tier tier-centre">
-            <div class="centre-node"><strong>Institute Wellness Centre</strong><span>IIT Patna</span></div>
-          </div>
-          <div class="children">
           <!-- Professor In-charge -->
-          <div class="tier">
-            <div class="team-block">
-              <h3>Professor In-charge Wellness (PIC Wellness)</h3>
-              <ul class="people">
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Mahendra Ram</strong><span class="p-sub">Professor In-charge Wellness</span><span class="p-role"><a href="mailto:pic_wellness@iitp.ac.in">pic_wellness@iitp.ac.in</a></span></div></li>
-              </ul>
-              <p>The PIC Wellness is the designated faculty member and reporting officer of the counsellors. The role oversees the work of the counselling team and the design and implementation of holistic health, mental well-being and stress-management initiatives for the student, faculty and staff community at IIT Patna, fostering a balanced and harmonious campus environment.</p>
-            </div>
+          <div class="team-block c-orange" id="team-pic">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-cap"/></svg></span>Professor In-charge Wellness (PIC Wellness)</h3>
+            <ul class="people">
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Mahendra Ram</strong><span class="p-sub">Professor In-charge Wellness</span><span class="p-role"><a href="mailto:pic_wellness@iitp.ac.in">pic_wellness@iitp.ac.in</a></span></div></li>
+            </ul>
+            <p>The PIC Wellness is the designated faculty member and reporting officer of the counsellors. The role oversees the work of the counselling team and the design and implementation of holistic health, mental well-being and stress-management initiatives for the student, faculty and staff community at IIT Patna, fostering a balanced and harmonious campus environment.</p>
           </div>
 
           <!-- Committee -->
-          <div class="tier">
-            <div class="team-block">
-              <h3>Institute Wellness Committee (Policy &amp; Oversight)</h3>
-              <p>The Institute Wellness Committee provides overall guidance, strategic direction and institutional oversight for wellness initiatives at IIT Patna. It works towards strengthening existing services, developing preventive support mechanisms and ensuring effective coordination among stakeholders.</p>
-              <ul>
-                <li>Formulate institutional policies and strategies for student wellness.</li>
-                <li>Plan and coordinate wellness programmes and awareness campaigns.</li>
-                <li>Strengthen counselling, mentorship and mental health support services.</li>
-                <li>Coordinate Wellness Wardens, professional counsellors, the Medical Unit and the Student Wellness Team.</li>
-                <li>Develop appropriate mechanisms for early intervention and crisis response.</li>
-                <li>Review the effectiveness of wellness initiatives and recommend improvements.</li>
-                <li>Promote awareness and sensitisation among faculty, staff and students.</li>
-                <li>Ensure respect for individual dignity, privacy and confidentiality.</li>
-              </ul>
-              <!-- TODO: Add Institute Wellness Committee members after confirmation -->
-            </div>
+          <div class="team-block c-purple" id="team-committee">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>Institute Wellness Committee (Policy &amp; Oversight)</h3>
+            <p>The Institute Wellness Committee provides overall guidance, strategic direction and institutional oversight for wellness initiatives at IIT Patna. It works towards strengthening existing services, developing preventive support mechanisms and ensuring effective coordination among stakeholders.</p>
+            <ul class="ticks">
+              <li>Formulate institutional policies and strategies for student wellness.</li>
+              <li>Plan and coordinate wellness programmes and awareness campaigns.</li>
+              <li>Strengthen counselling, mentorship and mental health support services.</li>
+              <li>Coordinate Wellness Wardens, professional counsellors, the Medical Unit and the Student Wellness Team.</li>
+              <li>Develop appropriate mechanisms for early intervention and crisis response.</li>
+              <li>Review the effectiveness of wellness initiatives and recommend improvements.</li>
+              <li>Promote awareness and sensitisation among faculty, staff and students.</li>
+              <li>Ensure respect for individual dignity, privacy and confidentiality.</li>
+            </ul>
+            <!-- TODO: Add Institute Wellness Committee members after confirmation -->
           </div>
 
           <!-- Wardens -->
-          <div class="tier">
-            <div class="team-block" id="wardens">
-              <h3>Wellness Wardens (Faculty Support)</h3>
-              <p>Wellness Wardens are designated faculty members who serve as approachable points of contact for students and facilitate wellness-related support within the residential campus. They act as a bridge between students, the Institute Wellness Committee, professional counsellors, hostel administration and other support systems.</p>
-              <ul>
-                <li>Maintain regular interaction with students and encourage open communication.</li>
-                <li>Help students access appropriate support for academic, personal, emotional and social concerns.</li>
-                <li>Promote a positive and supportive environment within hostels.</li>
-                <li>Recognise signs of distress and facilitate timely referrals to qualified professionals.</li>
-                <li>Coordinate with hostel wardens, counsellors and the Medical Unit when necessary.</li>
-                <li>Facilitate wellness awareness programmes and informal student interactions.</li>
-                <li>Encourage recreational, social and physical wellness activities.</li>
-                <li>Support students during examinations, academic transitions and placement seasons.</li>
-              </ul>
-              <p class="note">Wellness Wardens provide guidance and facilitate access to support. They do not replace professional mental health practitioners.</p>
-              <h4>Team Directory</h4>
-              <ul class="people grid">
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Abhishek Raj</strong><span class="p-sub">Mechanical Engineering</span><span class="p-role">Coordinator, Wellness Wardens</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Satendra Kumar</strong><span class="p-sub">Computer Science and Engineering</span><span class="p-role">Wellness Warden, CVR</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Sonal Shrivastava</strong><span class="p-sub">Chemical and Biochemical Engineering</span><span class="p-role">Wellness Warden, Asima &amp; Aryabhatta Girls</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Jose Parambil</strong><span class="p-sub">Chemical and Biochemical Engineering</span><span class="p-role">Wellness Warden, Kalam</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Mohan M. Garlapati</strong><span class="p-sub">Metallurgical and Materials Engineering</span><span class="p-role">Wellness Warden, Aryabhatta Boys</span></div></li>
-              </ul>
-              <!-- TODO: Add photographs, institutional email addresses and contact details after verification -->
-            </div>
+          <div class="team-block c-yellow" id="wardens">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-heartpulse"/></svg></span>Wellness Wardens (Faculty Support)</h3>
+            <p>Wellness Wardens are designated faculty members who serve as approachable points of contact for students and facilitate wellness-related support within the residential campus. They act as a bridge between students, the Institute Wellness Committee, professional counsellors, hostel administration and other support systems.</p>
+            <ul class="ticks">
+              <li>Maintain regular interaction with students and encourage open communication.</li>
+              <li>Help students access appropriate support for academic, personal, emotional and social concerns.</li>
+              <li>Promote a positive and supportive environment within hostels.</li>
+              <li>Recognise signs of distress and facilitate timely referrals to qualified professionals.</li>
+              <li>Coordinate with hostel wardens, counsellors and the Medical Unit when necessary.</li>
+              <li>Facilitate wellness awareness programmes and informal student interactions.</li>
+              <li>Encourage recreational, social and physical wellness activities.</li>
+              <li>Support students during examinations, academic transitions and placement seasons.</li>
+            </ul>
+            <p class="note">Wellness Wardens provide guidance and facilitate access to support. They do not replace professional mental health practitioners.</p>
+            <h4>Team Directory</h4>
+            <ul class="people grid">
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Abhishek Raj</strong><span class="p-sub">Mechanical Engineering</span><span class="p-role">Coordinator, Wellness Wardens</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Satendra Kumar</strong><span class="p-sub">Computer Science and Engineering</span><span class="p-role">Wellness Warden, CVR</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Sonal Shrivastava</strong><span class="p-sub">Chemical and Biochemical Engineering</span><span class="p-role">Wellness Warden, Asima &amp; Aryabhatta Girls</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Jose Parambil</strong><span class="p-sub">Chemical and Biochemical Engineering</span><span class="p-role">Wellness Warden, Kalam</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Dr. Mohan M. Garlapati</strong><span class="p-sub">Metallurgical and Materials Engineering</span><span class="p-role">Wellness Warden, Aryabhatta Boys</span></div></li>
+            </ul>
+            <!-- TODO: Add photographs, institutional email addresses and contact details after verification -->
           </div>
 
           <!-- Student team -->
-          <div class="tier">
-            <div class="team-block">
-              <h3>Student Wellness Team (Peer Engagement)</h3>
-              <p>The Student Wellness Team comprises committed student volunteers who work towards developing a caring, inclusive and supportive campus community. The team plays an important role in peer engagement, wellness awareness and encouraging students to seek appropriate support.</p>
-              <ul>
-                <li>Promote mental health awareness and positive lifestyle practices.</li>
-                <li>Encourage peer interaction, social inclusion and a sense of belonging.</li>
-                <li>Assist newly admitted students in adjusting to campus life.</li>
-                <li>Organise wellness campaigns, informal gatherings and recreational activities.</li>
-                <li>Encourage students experiencing difficulties to approach appropriate support services.</li>
-                <li>Facilitate communication between the student community and the Wellness Centre.</li>
-                <li>Identify opportunities to improve student well-being through constructive feedback.</li>
-                <li>Participate in sensitisation and peer-support training programmes.</li>
-              </ul>
-              <p class="note">Student volunteers serve as supportive peers and facilitators. They are not expected to diagnose mental health conditions, provide clinical counselling or independently manage emergencies.</p>
-              <h4>Student Welfare Board</h4>
-              <ul class="people grid">
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Divyesh R</strong><span class="p-sub">General Secretary, Welfare</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Deepesh</strong><span class="p-sub">Senior Year Secretary</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Mohit Joshi</strong><span class="p-sub">Junior Year Secretary</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Sahil Chaudhary</strong><span class="p-sub">Sophomore Year Secretary</span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Nandani</strong><span class="p-sub">Girls’ Secretary</span></div></li>
-              </ul>
-            </div>
+          <div class="team-block c-green" id="team-students">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-peers"/></svg></span>Student Wellness Team (Peer Engagement)</h3>
+            <p>The Student Wellness Team comprises committed student volunteers who work towards developing a caring, inclusive and supportive campus community. The team plays an important role in peer engagement, wellness awareness and encouraging students to seek appropriate support.</p>
+            <ul class="ticks">
+              <li>Promote mental health awareness and positive lifestyle practices.</li>
+              <li>Encourage peer interaction, social inclusion and a sense of belonging.</li>
+              <li>Assist newly admitted students in adjusting to campus life.</li>
+              <li>Organise wellness campaigns, informal gatherings and recreational activities.</li>
+              <li>Encourage students experiencing difficulties to approach appropriate support services.</li>
+              <li>Facilitate communication between the student community and the Wellness Centre.</li>
+              <li>Identify opportunities to improve student well-being through constructive feedback.</li>
+              <li>Participate in sensitisation and peer-support training programmes.</li>
+            </ul>
+            <p class="note">Student volunteers serve as supportive peers and facilitators. They are not expected to diagnose mental health conditions, provide clinical counselling or independently manage emergencies.</p>
+            <h4>Student Welfare Board</h4>
+            <ul class="people grid">
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Divyesh R</strong><span class="p-sub">General Secretary, Welfare</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Deepesh</strong><span class="p-sub">Senior Year Secretary</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Mohit Joshi</strong><span class="p-sub">Junior Year Secretary</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Sahil Chaudhary</strong><span class="p-sub">Sophomore Year Secretary</span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Nandani</strong><span class="p-sub">Girls’ Secretary</span></div></li>
+            </ul>
           </div>
 
-          </div><!-- /children -->
-
           <!-- Counsellors & Medical Unit (supports all branches) -->
-          <div class="tier">
-            <div class="team-block">
-              <h3>Professional Counsellors &amp; Medical Unit</h3>
-              <p>Professional counsellors play a central role in supporting psychological and emotional well-being. The Centre works in coordination with qualified mental health professionals and the Institute Medical Unit to facilitate counselling, clinical referrals and specialised care wherever required. This unit supports all of the teams above.</p>
-              <h4>Professional Counsellors</h4>
-              <ul class="people grid">
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Aditya Sahu</strong><span class="p-sub">Professional Counsellor</span><span class="p-role"><a href="mailto:Counselor2@iitp.ac.in">Counselor2@iitp.ac.in</a></span></div></li>
-                <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Shradha Tripathi</strong><span class="p-sub">Professional Counsellor</span><span class="p-role"><a href="mailto:Counselor1@iitp.ac.in">Counselor1@iitp.ac.in</a></span></div></li>
-              </ul>
-            </div>
+          <div class="team-block c-sky" id="team-counsellors">
+            <h3><span class="badge"><svg class="ico" aria-hidden="true"><use href="#i-steth"/></svg></span>Professional Counsellors &amp; Medical Unit</h3>
+            <p>Professional counsellors play a central role in supporting psychological and emotional well-being. The Centre works in coordination with qualified mental health professionals and the Institute Medical Unit to facilitate counselling, clinical referrals and specialised care wherever required. This unit supports all of the teams above.</p>
+            <h4>Professional Counsellors</h4>
+            <ul class="people grid">
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Aditya Sahu</strong><span class="p-sub">Professional Counsellor</span><span class="p-role"><a href="mailto:Counselor2@iitp.ac.in">Counselor2@iitp.ac.in</a></span></div></li>
+              <li class="person"><div class="avatar" aria-hidden="true"></div><div><strong>Shradha Tripathi</strong><span class="p-sub">Professional Counsellor</span><span class="p-role"><a href="mailto:Counselor1@iitp.ac.in">Counselor1@iitp.ac.in</a></span></div></li>
+            </ul>
           </div>
 
         </div>
@@ -229,32 +256,39 @@
     <section id="services">
       <div class="wrap">
         <h2>Wellness Services</h2>
-        <div class="service-list">
+        <div class="service-list icons">
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg></span>
             <h3>Psychological and Emotional Well-being</h3>
             <p>Support for academic stress, anxiety, emotional difficulties, loneliness, relationship concerns, adjustment difficulties and other personal challenges.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></span>
             <h3>Academic and Research Well-being</h3>
             <p>Guidance on academic pressure, examination stress, research challenges, time management, motivation and uncertainty about the future.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-activity"/></svg></span>
             <h3>Physical Wellness</h3>
             <p>Promotion of healthy lifestyles through yoga, meditation, sports, exercise, nutrition awareness and adequate sleep.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></span>
             <h3>Social Wellness</h3>
             <p>Initiatives encouraging positive relationships, meaningful interactions, teamwork, inclusiveness and community.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-target"/></svg></span>
             <h3>Life Skills and Personal Development</h3>
             <p>Workshops on communication, emotional regulation, decision-making, problem-solving, resilience and stress management.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></span>
             <h3>Preventive Wellness and Early Support</h3>
             <p>Awareness programmes, wellness assessments, appropriate screening and early referrals.</p>
           </div>
           <div>
+            <span class="s-icon"><svg class="ico" aria-hidden="true"><use href="#i-chat"/></svg></span>
             <h3>Counselling and Referral Services</h3>
             <p>Facilitating access to professional counselling and specialised psychological or psychiatric care where necessary.</p>
           </div>
@@ -263,7 +297,7 @@
     </section>
 
     <!-- ===== MANO-WEALTH ===== -->
-    <section id="mano-wealth" class="tinted">
+    <section id="mano-wealth" class="tinted tint-warm">
       <div class="wrap">
         <h2>MANO-WEALTH Portal</h2>
         <p class="sub">Digital Wellness Initiative: technology-enabled support for a healthier campus.</p>
@@ -275,13 +309,13 @@
           </div>
           <!-- Replace with a screenshot of the portal: <img src="images/manowealth.png" alt="..."> -->
           <div class="photo" role="img" aria-label="Image placeholder: MANO-WEALTH portal screenshot">
-            <span>Image<br><small>MANO-WEALTH screenshot</small></span>
+            <span><svg class="ico" aria-hidden="true"><use href="#i-image"/></svg>Image<br><small>MANO-WEALTH screenshot</small></span>
           </div>
         </div>
 
         <h3>Core Objectives</h3>
         <p>The implementation of the portal focuses on four foundational aims to protect the student community.</p>
-        <div class="service-list">
+        <div class="service-list numbered cols-2">
           <div>
             <h3>Early Identification</h3>
             <p>Uncovering sub-clinical signs of psychological distress, severe academic burnout, anxiety and mood fluctuations before they develop into acute behavioural issues.</p>
@@ -301,7 +335,7 @@
         </div>
 
         <h3>Key Functions</h3>
-        <div class="service-list">
+        <div class="service-list numbered">
           <div>
             <h3>Mandatory Health Evaluation Engine</h3>
             <p>The system acts as an administrative gateway, requiring students to fill out comprehensive mental wellness schedules at key milestones during their academic tenure. This helps track mental health and supports counsellors in early identification.</p>
@@ -334,7 +368,7 @@
         <h2>Wellness Activities and Outreach</h2>
         <p class="lead">The Centre encourages participation in activities that promote physical health, emotional balance, personal development and social engagement.</p>
 
-        <ul class="columns">
+        <ul class="chips">
           <li>Yoga and meditation sessions.</li>
           <li>Mental health awareness programmes and stress management workshops.</li>
           <li>Motivational talks and expert lectures.</li>
@@ -350,33 +384,33 @@
 
         <!-- Replace these with real event photos later -->
         <div class="gallery">
-          <div class="photo" role="img" aria-label="Photo placeholder: yoga session"><span>Photo<br><small>Yoga session</small></span></div>
-          <div class="photo" role="img" aria-label="Photo placeholder: workshop"><span>Photo<br><small>Workshop</small></span></div>
-          <div class="photo" role="img" aria-label="Photo placeholder: student event"><span>Photo<br><small>Student event</small></span></div>
+          <div class="photo" role="img" aria-label="Photo placeholder: yoga session"><span><svg class="ico" aria-hidden="true"><use href="#i-image"/></svg>Photo<br><small>Yoga session</small></span></div>
+          <div class="photo" role="img" aria-label="Photo placeholder: workshop"><span><svg class="ico" aria-hidden="true"><use href="#i-image"/></svg>Photo<br><small>Workshop</small></span></div>
+          <div class="photo" role="img" aria-label="Photo placeholder: student event"><span><svg class="ico" aria-hidden="true"><use href="#i-image"/></svg>Photo<br><small>Student event</small></span></div>
         </div>
       </div>
     </section>
 
     <!-- ===== RESOURCES ===== -->
-    <section id="resources" class="tinted">
+    <section id="resources" class="tinted tint-green">
       <div class="wrap">
         <h2>Resources</h2>
 
-        <div id="reach-out" class="block">
+        <div id="reach-out" class="card card-reach">
           <h3>Reach Out for Support</h3>
           <p>You do not need to wait until a difficulty becomes overwhelming to seek support. You may approach the Wellness Centre for academic or research stress, anxiety, persistent sadness, emotional distress, adjustment difficulties, loneliness, homesickness, sleep or concentration difficulties, relationship concerns, career anxiety, substance use concerns, loss of motivation or any other personal concern affecting your well-being.</p>
           <p>Students may reach out directly to a professional counsellor or approach a Wellness Warden for guidance and assistance.</p>
         </div>
 
         <div class="two-col">
-          <div class="block">
+          <div class="card card-privacy">
             <h3>Confidentiality and Privacy</h3>
             <p>The Centre is committed to respecting the dignity, privacy and confidentiality of every student seeking support. Personal information and counselling records should be handled securely and accessed only by appropriately authorised personnel in accordance with professional ethics, applicable laws and institutional policies.</p>
             <p>Information may be shared in limited circumstances where necessary to address serious safety concerns or fulfil legal obligations. Seeking wellness support should never be a source of stigma, discrimination or academic disadvantage.</p>
           </div>
-          <div class="block">
+          <div class="card card-friend">
             <h3>Supporting a Friend</h3>
-            <ul>
+            <ul class="ticks">
               <li>Listen with empathy and without judgement.</li>
               <li>Encourage them to speak with a professional counsellor.</li>
               <li>Offer to accompany them to the Centre if they wish.</li>
@@ -461,7 +495,7 @@
           </div>
 
           <div class="help-box">
-            <h3>Need help right now?</h3>
+            <h3><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>Need help right now?</h3>
             <p><strong>National Mental Health Helpline (Tele-MANAS)</strong><br>
               <a class="big-number" href="tel:14416">14416</a></p>
             <p><strong>National Emergency Helpline</strong><br>
@@ -476,9 +510,13 @@
 
   <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <div class="wrap">
-      <p><strong>Institute Wellness Centre</strong><br>Office of the Dean of Student Affairs, Indian Institute of Technology Patna</p>
-      <p class="small">&copy; <span id="year">2026</span> IIT Patna. Wellness assessments and information on this website are not a substitute for professional diagnosis or care.</p>
+    <div class="header-accent" aria-hidden="true"></div>
+    <div class="wrap footer-grid">
+      <img class="footer-logo" src="images/logo-256.png" alt="" width="256" height="256">
+      <div>
+        <p><strong>Institute Wellness Centre</strong><br>Office of the Dean of Student Affairs, Indian Institute of Technology Patna</p>
+        <p class="small">&copy; <span id="year">2026</span> IIT Patna. Wellness assessments and information on this website are not a substitute for professional diagnosis or care.</p>
+      </div>
     </div>
   </footer>
 
